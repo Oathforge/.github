@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Oathforge logo</title>
+  <desc id="logo-desc">Full-width Oathforge logo banner with the wordmark centered beside the icon and the tagline below.</desc>
+
+  <defs>
+    <linearGradient id="logo-bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05101d"/>
+      <stop offset="0.45" stop-color="#081827"/>
+      <stop offset="1" stop-color="#05070f"/>
+    </linearGradient>
+
+    <radialGradient id="logo-cyan-glow" cx="28%" cy="42%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="0.58" stop-color="#22d3ee" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="logo-violet-glow" cx="78%" cy="24%" r="58%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.15"/>
+      <stop offset="0.62" stop-color="#8b5cf6" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="logo-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+
+    <linearGradient id="brand-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="0.55" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+
+    <filter id="brand-shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#020617" flood-opacity="0.42"/>
+    </filter>
+
+    <filter id="wordmark-shadow" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#logo-bg)"/>
+  <rect width="1200" height="240" fill="url(#logo-cyan-glow)"/>
+  <rect width="1200" height="240" fill="url(#logo-violet-glow)"/>
+  <path d="M0 204 C160 184 250 228 408 206 C540 188 662 166 804 182 C944 198 1050 224 1200 186" fill="none" stroke="url(#logo-accent)" stroke-opacity="0.12" stroke-width="2"/>
+  <path d="M0 36 H1200" stroke="#93c5fd" stroke-opacity="0.08"/>
+  <path d="M0 214 H1200" stroke="#93c5fd" stroke-opacity="0.08"/>
+  <rect width="1200" height="240" fill="none" stroke="#38bdf8" stroke-opacity="0.08"/>
+
+  <g transform="translate(392 63)">
+    <g transform="translate(0 3) scale(1.34)" filter="url(#brand-shadow)">
+    <path d="M24 0 L47 12 V31 C47 45 38 56 24 63 C10 56 1 45 1 31 V12 Z" fill="url(#brand-gradient)"/>
+    <path d="M24 7 L40 15 V29 C40 39 34 47 24 52 C14 47 8 39 8 29 V15 Z" fill="#081827"/>
+    <path d="M8 15 L24 23 L24 33 L14 29 V43 C10 40 8 35 8 29 Z" fill="#79f2d1"/>
+    <path d="M24 23 L37 16 V27 L24 34 Z" fill="#3b82f6"/>
+    <path d="M14 29 L24 33 L34 27 V32 L24 38 L14 33 Z" fill="#0f172a"/>
+    </g>
+
+    <g transform="translate(82 16)" filter="url(#wordmark-shadow)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+      <text x="0" y="28" fill="#f8fafc" font-size="52" font-weight="760" letter-spacing="4.2">OATHFORGE</text>
+      <text x="3" y="62" fill="#a9b8cd" font-size="18" font-weight="430" letter-spacing="2">forge reliable software</text>
+    </g>
+  </g>
+</svg>

@@ -1,5 +1,9 @@
 # Oathforge
 
+<p align="center">
+  <img src="../assets/oathforge-logo.svg" alt="Oathforge" width="960">
+</p>
+
 **Practical open-source building blocks for backend development.**
 
 Oathforge is a non-profit open-source organization dedicated to publishing reusable software utilities shaped by years of real-world development experience.
